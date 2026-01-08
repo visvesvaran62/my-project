@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Services | RS Mani Transport</title>
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #f4f6f8;
+    }
+
+    header {
+      background: #000;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+   
+    .service-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+      border-radius: 15px;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+
+<body>
+
+
+<header>
+  <h1>Our Services</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+
+<div class="container mt-5">
+  <h2 class="text-center mb-4">What We Offer</h2>
+
+  <div class="row g-4">
+
+  
+    <div class="col-md-4">
+      <div class="card service-card" onclick="showService('Tourist Bus','Luxury tourist buses with LED lighting, music system and comfortable seats.')">
+        <img src="" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">Tourist Bus</h5>
+          <p class="card-text">Luxury travel experience</p>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="col-md-4">
+      <div class="card service-card" onclick="showService('Daily Route Bus','Reliable daily buses across Tamil Nadu with punctual timings.')">
+        <img src="" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">Daily Route Bus</h5>
+          <p class="card-text">Safe & on-time service</p>
+        </div>
+      </div>
+    </div>
+
+ 
+    <div class="col-md-4">
+      <div class="card service-card" onclick="showService('AC Sleeper Bus','Premium AC sleeper buses from Chennai to Vedharanyam.')">
+        <img src="" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">AC Sleeper Bus</h5>
+          <p class="card-text">Comfortable long journeys</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<div class="modal fade" id="serviceModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 id="serviceTitle"></h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" id="serviceDesc"></div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+  function showService(title, desc) {
+    document.getElementById("serviceTitle").innerText = title;
+    document.getElementById("serviceDesc").innerText = desc;
+
+    let modal = new bootstrap.Modal(document.getElementById("serviceModal"));
+    modal.show();
+  }
+</script>
+
+</body>
+</html>
